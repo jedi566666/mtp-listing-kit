@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jedi566666.github.io/mtp-listing-kit/sitemap.xml
